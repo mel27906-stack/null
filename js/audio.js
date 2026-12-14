@@ -50,11 +50,11 @@ function playSound(name) {
 
 // ----- Music: normal Audio (streams, so it uses little memory) -----
 // Note: iPhone ignores .volume, so set the loudness inside the audio files
-const music = new Audio('audio/ending.mp3');
+const music = new Audio('audio/music.mp3');
 music.loop = true;
 music.volume = 0.4;
 
-const endingMusic = new Audio('audio/music.mp3');
+const endingMusic = new Audio('audio/ending.mp3');
 endingMusic.loop = true;
 endingMusic.volume = 0.5;
 
