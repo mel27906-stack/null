@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>A Little Birthday Adventure</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <button id="btn-mute" aria-label="Sound on/off">🔊</button>
+  <button id="btn-song" class="hidden" aria-label="Change song">🎶</button>
+
+  <!-- Touch controls (CSS shows them only on touchscreens) -->
+  <div id="controls">
+    <div class="pad">
+      <button id="btn-left">&#9664;</button>
+      <button id="btn-right">&#9654;</button>
+    </div>
+    <button id="btn-jump">&#9650;</button>
+  </div>
+
+  <!-- ENDING SCREEN: edit the text below to personalize it -->
+  <div id="end-screen" class="hidden">
+
+    <!-- Shown ONLY when every star and present was collected -->
+    <div id="end-full">
+      <h1>Happy Birthday, MOCHEN!</h1>
+      <p>I WISH YOU A VERY NICE BIRTHDAY. <br>
+        YOU ARE THE LIGHT OF HOPE TO MY DARKNESS.</p>
+ 
+
+
+    </div>
+
+    <!-- Shown when something was missed -->
+    <div id="end-retry" class="hidden">
+      <h1>Almost there!</h1>
+      <p>You missed something along the way. Keep exploring to find everything!</p>
+      <button id="btn-continue">Keep exploring</button>
+    </div>
+
+
+
+    <p id="end-score"></p>
+    
+
+    <a id="btn-next" href="https://digitalbouquet.org/share/7aab163f95">Your next surprise</a>
+
+    <button id="btn-replay">Play again</button>
+
+
+
+  </div>
+
+
+    <!-- Popup shown when a present is picked up -->
+  <div id="present-popup" class="hidden">
+    <div class="box">
+      <button id="btn-close" aria-label="Close">X</button>
+      <p id="present-text"></p>
+    </div>
+  </div>
+  
+  <div id="rotate-hint">Please turn your phone sideways</div>
+
+  <!-- Order matters: later files use things defined in earlier ones -->
+  <script src="js/level.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
